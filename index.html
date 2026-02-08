@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Me 💖</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: #ffe9f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Georgia", serif;
+  }
+
+  .container {
+    text-align: center;
+  }
+
+  .envelope {
+    width: 220px;
+    height: 140px;
+    background: #ffb6c9;
+    border-radius: 12px;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  }
+
+  .envelope::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 110px solid transparent;
+    border-right: 110px solid transparent;
+    border-bottom: 70px solid #f49bb4;
+    border-radius: 10px;
+  }
+
+  .open-text {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    color: #7a2e44;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .message {
+    display: none;
+    margin-top: 30px;
+    background: white;
+    padding: 22px;
+    width: 260px;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    color: #7a2e44;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .hearts {
+    margin-bottom: 15px;
+    font-size: 20px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="hearts">💗 💕 💗</div>
+
+  <div class="envelope" onclick="openMsg()">
+    <div class="open-text">Open Me</div>
+  </div>
+
+  <div class="message" id="msg">
+    This friendship is the greatest treasure we got in this college.
+    <br><br>
+    We hope to preserve it for lifetime.
+    <br><br>
+    <strong>
+      Will you be our galentine, this valentine's? 💖
+    </strong>
+  </div>
+</div>
+
+<script>
+  function openMsg() {
+    document.querySelector('.envelope').style.display = 'none';
+    document.getElementById('msg').style.display = 'block';
+  }
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
